@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.10.0
+
+- Switch tabs directly below the address bar, open a new tab with **+**, and tap the eye to choose a user agent. Hold the eye to hide or restore the address bar and toolbar.
+- Start from a local home page and use the address bar to find bookmarks, history and open tabs.
+- Inspect page elements, preview mobile layouts, check accessibility and share a redacted network timeline.
+- Organize project tabs, bookmarks and notes in workspaces.
+- Translate pages or selected text on your device after downloading the language packs. Translation is powered by Google Translate.
+- Find supported video and audio sources more reliably and verify downloaded files.
+
+Requires Android 7.0 or newer. Version code 29, target SDK 36.
+
 ## 1.8.5
 
 This release includes the changes made in 1.8.1 through 1.8.4. Android 7.0 is now the minimum supported version.

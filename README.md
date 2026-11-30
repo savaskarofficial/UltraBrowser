@@ -2,22 +2,23 @@
 
 An Android browser with privacy controls, cookie editing, downloads and web tools.
 
-[Download the APK](https://github.com/savaskarofficial/UltraBrowser/releases/download/1.8.5/UltraBrowser-1.8.5-release.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.ultra.browser) | [Release notes](CHANGELOG.md) | [Report an issue](https://github.com/savaskarofficial/UltraBrowser/issues)
+[Download the APK](https://github.com/savaskarofficial/UltraBrowser/releases/download/1.10.0/UltraBrowser-1.10.0-release.apk) | [Google Play](https://play.google.com/store/apps/details?id=com.ultra.browser) | [Release notes](CHANGELOG.md) | [Report an issue](https://github.com/savaskarofficial/UltraBrowser/issues)
 
-**Latest release: 1.8.5**
+**Latest release: 1.10.0**
 **Requires Android 7.0 or newer.**
 
 This repository hosts official APK releases, documentation and issue reports. Application source files, source archives and Android App Bundles (AABs) are not published here.
 
 ## Browsing
 
-- Tabs with page previews, favicons, search, groups, suspension and recently closed pages.
+- A tab strip below the address bar with a **+** button for new tabs. The tab switcher includes page previews, favicons, search, groups, suspension and recently closed pages.
+- A local start page, with bookmarks, history and open-tab suggestions in the address bar.
 - Saved normal sessions, including previews and favicons after an app restart.
 - Desktop and reading modes with visible On/Off states.
 - A search-engine picker in the address bar, with the same choices as Settings. Selecting an engine opens its home page.
 - Back and Forward beside the eye control. Tap the eye to choose a user agent; hold it to hide or show the address bar and tools.
 - Find in page, sharing, bookmarks, notes, page source, local page-text editing and screenshots.
-- An eleven-step tutorial that marks the controls and explains tap and hold gestures.
+- A guided tutorial that marks the controls and explains tap and hold gestures.
 - Compact Material dialogs and forms, with saved-page content kept clear of system bars.
 
 ## Cookies, site settings and saved data
@@ -28,7 +29,7 @@ The floating cookie icon is a native app control. It works with page JavaScript 
 
 Site settings control JavaScript, third-party cookies, pop-ups, desktop layout and content blocking. Account profiles keep separate sign-ins and site storage. Private tabs use a separate WebView profile and are excluded from saved normal history, sessions and thumbnails. Profile features need a compatible WebView provider.
 
-Bookmarks and notes support search, organization, import and export. Notes also support password-protected backups. Saved offline pages and PDF printing are available from the browser menu.
+Workspaces group related tabs, bookmarks and notes. Bookmarks and notes support search, organization, import and export. Notes also support password-protected backups. Saved offline pages and PDF printing are available from the browser menu.
 
 Cookie and storage snapshots include WebView-visible cookies plus local and session storage. They do not copy IndexedDB or service workers. A restored tab may reload, so unsaved forms and page memory can be lost.
 
@@ -44,19 +45,19 @@ This release requests no device camera, microphone or location permission. Websi
 
 The download queue supports pause and resume, scheduling, Wi-Fi restrictions, connection limits, destination folders and SHA-256 checks. Resume depends on the server supporting compatible range requests and unchanged content.
 
-Supported unencrypted HLS and DASH downloads include quality and audio selection and MP4 assembly. Live streams, DRM and encrypted media are not supported. Website and device codec support still apply.
+The media picker finds supported video and audio sources on the open page. Supported unencrypted HLS and DASH downloads include quality and audio selection and MP4 assembly. Live streams, DRM and encrypted media are not supported. Website and device codec support still apply.
 
 Downloads run while the app is visible and through ordinary Android jobs in the background. Android may delay or stop background work. Open the app to resume promptly, including after a reboot or force-stop.
 
 ## Web tools
 
-The app includes a request editor, response-header checks, network probes, encoding and hashing helpers, JWT tools, request-history metadata and the Eruda and vConsole page consoles.
+Inspect an element’s HTML, styles and dimensions, preview common mobile layouts, check accessibility, and review available resource timings. The browser can share a network report with sensitive request details removed, view page source, and check HTTP headers, DNS records and certificates.
 
-Request history contains the metadata WebView exposes, rather than a complete network capture. Page consoles and filters do not provide desktop extension support. Use testing tools only on systems you own or have permission to test.
+Translate selected text or page text on your device after downloading language packs. Translation is powered by [Google Translate](https://cloud.google.com/translate). See the [privacy policy](https://undercoveritfirm.com/ultimatebrowser-privacy.html) for translation data handling.
 
 ## Screenshots
 
-These screenshots show an earlier interface. Controls and dialog layouts have changed in 1.8.5.
+These screenshots show an earlier version of UltraBrowser.
 
 | Browser | Menu | Web tools |
 | --- | --- | --- |
@@ -72,17 +73,17 @@ Download the signed APK from [Releases](https://github.com/savaskarofficial/Ultr
 
 | Release | Version code | Minimum Android | Target SDK |
 | --- | --- | --- | --- |
-| 1.8.5 | 26 | Android 7.0 (API 24) | Android 16 (API 36) |
+| 1.10.0 | 29 | Android 7.0 (API 24) | Android 16 (API 36) |
 
-The GitHub APK is signed with the same certificate as the previous official GitHub release. Android updates require a matching signing certificate; a debug-signed build cannot be updated in place with this release.
+The APK uses the same signing certificate as the previous GitHub release. Update GitHub installs with this APK and Google Play installs through Google Play.
 
-SHA-256 for `UltraBrowser-1.8.5-release.apk`:
+SHA-256 for `UltraBrowser-1.10.0-release.apk`:
 
 ```text
-4d9a8278aa0208fb0c3ae1082b6ae2e16da63af8b90a0b8a8d7572a05e48ee22
+bf0a03d67ed0aaef067e65337ccad353eddf847aa71e26cff15bec1711084e1a
 ```
 
-The requested permission set remains within the published 1.7.0 APK's set, including the same storage SDK limits. Website features also depend on the installed Android System WebView.
+Website and profile features depend on the installed Android System WebView.
 
 ## Support
 
